@@ -1,0 +1,13 @@
+{
+  "name": "snehitha-pg-manager",
+  "version": "1.0.0",
+  "description": "Snehitha Women's PG Manager - full stack app with Postgres database and password login",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
